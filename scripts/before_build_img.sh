@@ -11,7 +11,7 @@ fi
 
 # patchs
 rsync -a --no-o --no-g --progress ../patches/patches-6.12/ openwrt/target/linux/rockchip/patches-6.12/
-rsync -a --no-o --no-g --progress ../patches/backport-6.12/others/ openwrt/target/linux/generic/backport-6.12/
+#rsync -a --no-o --no-g --progress ../patches/backport-6.12/others/ openwrt/target/linux/generic/backport-6.12/
 # bbr3
 rsync -a --no-o --no-g --progress ../patches/backport-6.12/bbr3/ openwrt/target/linux/generic/backport-6.12/
 # fullcone
