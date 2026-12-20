@@ -134,7 +134,7 @@ sed -i -e "/boardname=/r $APPEND_TEXT" openwrt/target/linux/rockchip/armv8/base-
 )
 
 # 2025.10.17 rust disable download
-sed -i 's/--set=llvm\.download-ci-llvm=true/--set=llvm.download-ci-llvm=false/' openwrt/feeds/packages/lang/rust/Makefile
+#sed -i 's/--set=llvm\.download-ci-llvm=true/--set=llvm.download-ci-llvm=false/' openwrt/feeds/packages/lang/rust/Makefile
 
 # go lang version 2025.10.16
 (
